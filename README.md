@@ -1,10 +1,10 @@
 # Ahmed Khubaib
 
-**Applied AI | Quantitative Risk | Financial Data Science | Model Evaluation**
+**Quantitative Finance | AI Engineering | Financial Data Science | Model Evaluation**
 
 I am a graduate researcher pursuing an MS in Quantitative Risk Analysis and Management at Georgia State University's J. Mack Robinson College of Business (expected May 2027).
 
-My work focuses on the intersection of artificial intelligence, statistical modeling, financial risk and responsible AI. My graduate research experience includes applied machine learning and retrieval-augmented generation systems, alongside teaching experience in AI governance.
+My work sits at the intersection of quantitative finance and AI engineering: stochastic calculus, securities pricing and trading, statistical modeling, and production-grade machine learning systems for financial risk and fraud. My graduate research experience includes applied machine learning and retrieval-augmented generation systems, alongside teaching experience in AI governance.
 
 ## Research Interests
 
@@ -21,7 +21,7 @@ My work focuses on the intersection of artificial intelligence, statistical mode
 - **Programming:** Python, R, SQL, C++, C#, Java, JavaScript/TypeScript (Node.js, React), Ruby, MATLAB
 - **Machine Learning:** Regression, classification, regularization, feature selection, model evaluation and statistical learning
 - **Artificial Intelligence:** Retrieval-augmented generation, LLM evaluation, AI guardrails and document intelligence
-- **Quantitative Finance:** ARIMA, GARCH, copulas, Monte Carlo simulation, Value at Risk, Expected Shortfall and stress testing
+- **Quantitative Finance:** Stochastic calculus, securities pricing and trading, derivatives, ARIMA, GARCH, copulas, Monte Carlo simulation, Value at Risk, Expected Shortfall and stress testing
 - **Engineering:** Data pipelines, APIs, Docker, Kubernetes, MLOps, MongoDB, Databricks, data lakes, Spark, Snowflake and AWS
 - **Analytics & BI:** Excel, Power BI, Tableau, exploratory data analysis and data visualization
 - **Certifications:** Adobe Analytics Developer; Associate Data Analyst
