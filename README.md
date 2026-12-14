@@ -18,7 +18,7 @@ My work focuses on the intersection of artificial intelligence, statistical mode
 
 ## Technical Skills
 
-- **Programming:** Python, R, SQL
+- **Programming:** Python, R, SQL, C++, Java, JavaScript/TypeScript (Node.js, React), Ruby
 - **Machine Learning:** Regression, classification, regularization, feature selection, model evaluation and statistical learning
 - **Artificial Intelligence:** Retrieval-augmented generation, LLM evaluation, AI guardrails and document intelligence
 - **Quantitative Finance:** ARIMA, GARCH, copulas, Monte Carlo simulation, Value at Risk, Expected Shortfall and stress testing
