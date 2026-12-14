@@ -1,10 +1,10 @@
 # Ahmed Khubaib
 
-**Quantitative Finance | AI Engineering | Financial Data Science | Model Evaluation**
+**Applied AI | Quantitative Risk | Financial Data Science | Model Evaluation**
 
 I am a graduate researcher pursuing an MS in Quantitative Risk Analysis and Management at Georgia State University's J. Mack Robinson College of Business (expected May 2027).
 
-My work sits at the intersection of quantitative finance and AI engineering: stochastic calculus, securities pricing and trading, statistical modeling, and production-grade machine learning systems for financial risk and fraud. My graduate research experience includes applied machine learning and retrieval-augmented generation systems, alongside teaching experience in AI governance.
+My work focuses on the intersection of artificial intelligence, statistical modeling, financial risk and responsible AI. My graduate research experience includes applied machine learning and retrieval-augmented generation systems, alongside teaching experience in AI governance.
 
 ## Research Interests
 
