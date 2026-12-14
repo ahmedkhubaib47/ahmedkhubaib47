@@ -18,11 +18,13 @@ My work focuses on the intersection of artificial intelligence, statistical mode
 
 ## Technical Skills
 
-- **Programming:** Python, R, SQL, C++, C#, Java, JavaScript/TypeScript (Node.js, React), Ruby
+- **Programming:** Python, R, SQL, C++, C#, Java, JavaScript/TypeScript (Node.js, React), Ruby, MATLAB
 - **Machine Learning:** Regression, classification, regularization, feature selection, model evaluation and statistical learning
 - **Artificial Intelligence:** Retrieval-augmented generation, LLM evaluation, AI guardrails and document intelligence
 - **Quantitative Finance:** ARIMA, GARCH, copulas, Monte Carlo simulation, Value at Risk, Expected Shortfall and stress testing
-- **Engineering:** Data pipelines, APIs, Docker, Kubernetes, MLOps, MongoDB, Databricks and data lakes
+- **Engineering:** Data pipelines, APIs, Docker, Kubernetes, MLOps, MongoDB, Databricks, data lakes, Spark, Snowflake and AWS
+- **Analytics & BI:** Excel, Power BI, Tableau, exploratory data analysis and data visualization
+- **Certifications:** Adobe Analytics Developer; Associate Data Analyst
 
 ## Selected Projects
 
@@ -41,5 +43,7 @@ Additional independent AI and machine learning demonstrations are linked as thei
 **Georgia State University** — MS in Quantitative Risk Analysis and Management, expected May 2027. Graduate research and teaching experience in applied AI, machine learning and AI governance.
 
 **Lahore University of Management Sciences (LUMS)** — BSc (Hons) Management Science, 2025.
+
+**LinkedIn:** [linkedin.com/in/ahmed-khubaib47](https://www.linkedin.com/in/ahmed-khubaib47)
 
 *This portfolio contains academic research, reproducible technical implementations and independent demonstrations. Proprietary corporate code and confidential research data are not included.*
