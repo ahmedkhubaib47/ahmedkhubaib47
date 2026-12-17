@@ -6,6 +6,12 @@ I am a graduate researcher pursuing an MS in Quantitative Risk Analysis and Mana
 
 My work focuses on the intersection of artificial intelligence, statistical modeling, financial risk and responsible AI. My graduate research experience includes applied machine learning and retrieval-augmented generation systems, alongside teaching experience in AI governance.
 
+## Research Experience
+
+- **Truist research project, Georgia State University** — Data Scientist; led backend development of a retrieval-augmented generation system for financial document intelligence.
+- **FanDuel research project, Georgia State University** — Data Scientist; led a machine learning group on predictive modeling and model evaluation.
+- **Teaching Assistant, AI Governance, Georgia State University** — responsible AI, guardrails and risk oversight.
+
 ## Research Interests
 
 - Applied AI and large language model evaluation
