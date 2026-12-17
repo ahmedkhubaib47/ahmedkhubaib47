@@ -30,13 +30,14 @@ My work focuses on the intersection of artificial intelligence, statistical mode
 
 | Project | Focus |
 |---|---|
-| [Annuity Fair Market Value Prediction](https://github.com/ahmedkhubaib47/annuity-fmv-predictive-modeling) | Predictive analytics and statistical regression |
+| [Financial Document RAG](https://github.com/ahmedkhubaib47/financial-document-rag) | Retrieval-augmented generation, grounded citations and retrieval evaluation |
 | [Insurance Customer Propensity Modeling](https://github.com/ahmedkhubaib47/insurance-customer-propensity-modeling) | Classification, LASSO and model evaluation |
 | [Financial Tail Risk Modeling](https://github.com/ahmedkhubaib47/financial-tail-risk-garch-copula) | GARCH, copulas, VaR and Expected Shortfall |
-| [Leveraged Portfolio Stress Testing](https://github.com/ahmedkhubaib47/leveraged-portfolio-stress-testing) | Monte Carlo simulation and financial risk |
-| [Treasury Yield Curve Analysis](https://github.com/ahmedkhubaib47/treasury-yield-curve-risk-modeling) | Interest rate risk and factor modeling |
+| [ML Model Evaluation Framework](https://github.com/ahmedkhubaib47/ml-model-evaluation-framework) | Model comparison, calibration and evaluation |
+| [Annuity Fair Market Value Prediction](https://github.com/ahmedkhubaib47/annuity-fmv-predictive-modeling) | Predictive analytics and statistical regression |
+| [LLM Governance and Guardrails](https://github.com/ahmedkhubaib47/llm-governance-and-guardrails) | LLM evaluation, guardrails and model risk |
 
-Additional independent AI and machine learning demonstrations are linked as their implementations are completed and tested.
+Additional repositories cover [copula dependence modeling](https://github.com/ahmedkhubaib47/copula-dependence-modeling), [leveraged portfolio stress testing](https://github.com/ahmedkhubaib47/leveraged-portfolio-stress-testing), [treasury yield curve risk modeling](https://github.com/ahmedkhubaib47/treasury-yield-curve-risk-modeling), [fixed-income risk and hedging](https://github.com/ahmedkhubaib47/fixed-income-risk-hedging), an [end-to-end MLOps pipeline](https://github.com/ahmedkhubaib47/end-to-end-mlops-pipeline), [consumer payment analytics](https://github.com/ahmedkhubaib47/consumer-payment-analytics), [elder fraud loss modeling](https://github.com/ahmedkhubaib47/elder-fraud-loss-modeling), [BankScamBench](https://github.com/ahmedkhubaib47/bank-scam-bench), and [financial crime and digital economy research](https://github.com/ahmedkhubaib47/financial-crime-and-digital-economy-research) and [WireBrake](https://github.com/ahmedkhubaib47/wirebrake), a scam-prevention app that adds friction before money moves (documentation public; source private during development, to be released as open source on completion).
 
 ## Academic Background
 
